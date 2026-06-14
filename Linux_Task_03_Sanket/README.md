@@ -39,11 +39,3 @@ Linux_Task_03_Sanket/
 | Uptime | 21 min |
 | ssh.service | inactive (disabled) |
 | NetworkManager | active (running, PID 571) |
-
-## Screenshots To Add
-1. partA_ps_psaux_top.png
-2. partB_sleep_kill.png
-3. partC_system_monitoring.png
-4. partD_services.png
-5. partE_script_output.png
-6. partF_ss_who_w_last.png
